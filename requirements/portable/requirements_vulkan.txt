@@ -12,7 +12,7 @@ tqdm
 
 # API
 flask_cloudflared==0.0.14
-sse-starlette==1.6.5
+sse-starlette==2.3.5
 tiktoken
 
 # CUDA wheels
